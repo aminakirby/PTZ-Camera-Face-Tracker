@@ -27,7 +27,7 @@ import socket
 import time as t
 import _thread
 from datetime import datetime
-#import tensorflow as tf
+#import tensorflow as tf                                                                                                        #I've had plans to implement a true neural network rather than an object detection classifier- to be continued.
 
 #Network & UDP Parameters
 sendIPAddress = "CAMERA_IP_HERE"
