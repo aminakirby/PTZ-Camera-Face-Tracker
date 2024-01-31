@@ -27,8 +27,8 @@ from datetime import datetime
 #import tensorflow as tf
 
 #Network & UDP Parameters
-sendIPAddress = "192.168.1.50"
-receiveIPAddress = "192.168.1.90"
+sendIPAddress = "CAMERA_IP_HERE"
+receiveIPAddress = "SERVER_IP_HERE"
 sendPort = 5060
 receivePort = 5090
 ping = "~"
@@ -93,8 +93,8 @@ numNoObjectFrames = 0
 resetTime = 10
 
 #Object Detection Classifiers
-#face_cascade = cv2.CascadeClassifier('/Users/macmini-2/Desktop/Face Detection/haarcascade_frontalface_default.xml')
-face_cascade = cv2.CascadeClassifier('/Users/macmini-2/Desktop/Face Detection/haarcascade_mcs_upperbody.xml')
+#face_cascade = cv2.CascadeClassifier('HAARCASCASE_MCS_UPPERBODY.XML FILEPATH_HERE')
+face_cascade = cv2.CascadeClassifier('HAARCASCASE_FRONTALFACE_DEFAULT.XML FILEPATH_HERE')                                       #This works best with either the haarcascade_frontalface_default or haarcascade_mcs_upperbody XML files 
 
 #Webcam Capture Parameters
 camera = cv2.VideoCapture(0)
