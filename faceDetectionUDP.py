@@ -18,6 +18,8 @@
 #adjustments back to the camera via UDP. This was initially designed to work with our Q-SYS PTZ cameras; however
 #the same code can be modified to use with any PTZ camera that intakes UDP, TCP, VISCA or Serial.
 #It is best run off of a mini Desktop(such as an Intel NUC or Mac Mini) using an HDMI -> USB capture card.
+#This script also includes a timer which will shut off the script at 12:55AM each evening so that the device running the
+#script can restart. In my use-case, the device was set to auto-run this script once it has restart.
 
 import cv2
 import socket
