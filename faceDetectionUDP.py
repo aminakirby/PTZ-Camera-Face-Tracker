@@ -15,8 +15,9 @@
 #DESCRIPTION:
 #This script is designed to intake a PTZ camera's video feed, process it through an OpenCV object detection classifier,
 #and then based on where a detected face or body is located in relation to the center of the frame, send PTZ coordinate
-#adjustments back to the camera via UDP. This was initially designed to work with our Q-SYS PTZ cameras; however
-#the same code can be modified to use with any PTZ camera that intakes UDP, TCP, VISCA or Serial.
+#adjustments back to the camera via UDP. It will also adjust the camera pan and tilt speed depending on how far away
+#the detected face or body is from the center of the frame. This was initially designed to work with our Q-SYS PTZ cameras;
+#however the same code can be modified to use with any PTZ camera that intakes UDP, TCP or HTTP commands.
 #It is best run off of a mini Desktop(such as an Intel NUC or Mac Mini) using an HDMI -> USB capture card.
 #This script also includes a timer which will shut off the script at 12:55AM each evening so that the device running the
 #script can restart. In my use-case, the device was set to auto-run this script once it has restart.
