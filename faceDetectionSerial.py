@@ -22,7 +22,7 @@
 import cv2
 import serial
 import time as t
-#import tensorflow as tf
+#import tensorflow as tf                                                                                                        #I've had plans to implement a true neural network rather than an object detection classifier- to be continued.
 
 #Serial Initialize
 ser = serial.Serial('/dev/tty.usbserial-3130', 9600)                                                                            #Set USB port used for PTZ camera communication.
